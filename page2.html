@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>accepted.</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Inter:wght@300;400;500&family=Caveat:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+background:#F7F4EE;
+font-family:'Inter',sans-serif;
+color:#5d6559;
+padding:45px;
+}
+
+.backBtn{
+
+background:#eef3e7;
+border:none;
+
+padding:12px 22px;
+border-radius:999px;
+
+cursor:pointer;
+
+font-family:'Inter',sans-serif;
+font-size:.95rem;
+
+margin-bottom:28px;
+
+transition:.25s ease;
+}
+
+.backBtn:hover{
+
+background:#dce6d3;
+transform:translateX(-4px);
+}
+
+h1{
+font-family:'Cormorant Garamond',serif;
+font-size:3rem;
+text-align:center;
+margin-bottom:10px;
+}
+
+.sub{
+font-family:'Caveat',cursive;
+text-align:center;
+font-size:1.5rem;
+margin-bottom:45px;
+color:#7b8573;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:24px;
+}
+
+.card{
+background:#fffdf9;
+padding:28px;
+border-radius:24px;
+box-shadow:0 10px 28px rgba(0,0,0,.06);
+transition:.25s ease;
+}
+
+.card:hover{
+transform:translateY(-6px);
+}
+
+h2{
+font-family:'Cormorant Garamond',serif;
+font-size:2rem;
+margin-top:0;
+}
+
+.small{
+font-family:'Caveat',cursive;
+font-size:1.25rem;
+color:#7c8574;
+}
+
+.leaf{
+
+position:fixed;
+
+bottom:30px;
+right:30px;
+
+font-size:2rem;
+cursor:pointer;
+
+z-index:1000;
+
+transition:.25s ease;
+}
+
+.leaf:hover{
+
+transform:rotate(-10deg) scale(1.1);
+}
+
+.song{
+display:inline-block;
+margin-top:10px;
+padding:10px 18px;
+background:#d9e4d1;
+border-radius:999px;
+text-decoration:none;
+color:#4f564c;
+
+transition:.25s ease;
+}
+
+.song:hover{
+
+background:#cad8c1;
+transform:translateY(-2px);
+}
+
+/* POPUP */
+
+.overlay{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+background:rgba(0,0,0,.18);
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+opacity:0;
+visibility:hidden;
+
+transition:.35s ease;
+
+z-index:2000;
+}
+
+.overlay.show{
+
+opacity:1;
+visibility:visible;
+}
+
+.popup{
+
+background:white;
+
+padding:38px;
+
+border-radius:22px;
+
+max-width:500px;
+width:90%;
+
+text-align:center;
+
+box-shadow:0 18px 50px rgba(0,0,0,.15);
+
+transform:translateY(25px) scale(.95);
+
+opacity:0;
+
+transition:.35s ease;
+}
+
+.overlay.show .popup{
+
+transform:translateY(0) scale(1);
+
+opacity:1;
+}
+
+.closeBtn{
+
+margin-top:22px;
+
+border:none;
+
+padding:12px 22px;
+
+border-radius:999px;
+
+background:#d9e4d1;
+
+cursor:pointer;
+
+font-family:'Inter',sans-serif;
+
+transition:.25s ease;
+}
+
+.closeBtn:hover{
+
+background:#cad8c1;
+transform:translateY(-2px);
+}
+
+</style>
+</head>
+
+<body>
+
+<button class="backBtn"
+onclick="window.location.href='index.html'">
+
+← back
+
+</button>
+
+<h1>accepted.</h1>
+
+<div class="sub">
+you really should've read the fine print.
+</div>
+
+<div class="grid">
+
+<div class="card">
+
+<h2>side effects</h2>
+
+<p>
+• smiling at your phone(in ur case laptop but phone sounds better) like an idiot<br>
+• hearing songs and immediately going "THIS IS SO YOU"<br>
+• missing me all the time<br>
+• getting the cutest gifts ever<br>
+• unlimited love and emotional support
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>official evidence folder</h2>
+
+<p>
+<strong>EXHIBIT A:</strong><br>
+99 NIGHTS<br>
+first game we played on call and omg<br>
+you ws so done w the game😭<br>
+i ws js laughing i think-
+</p>
+
+<br>
+
+<p>
+<strong>EXHIBIT B:</strong><br>
+field tripp(i think i mentioned in one of the letters ki fav day)<br>
+but yes i want more dates like dat w u
+</p>
+
+<a class="song"
+href="https://open.spotify.com/track/0u3QikkRdhYeonObLZZwVy?si=WwpfLvFmS4WbCPPrwrJiyw"
+target="_blank">
+
+numero uno (tb)
+
+</a>
+
+</div>
+
+<div class="card">
+
+<h2>updates</h2>
+
+<p class="small">latest update:</p>
+
+<p>
+✓ communication improvements<br>
+✓ increased honesty stats<br>
+✓ awkwardness deleted(hopefully)<br>
+✓ bugs fixed👍
+</p>
+
+<p class="small">known issues:</p>
+
+<p>
+• missing you too much<br>
+• occasional overthinking<br>
+• attachment bohot jyada
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>play xo w me</h2>
+
+<p>
+WITHOUT CHEATING
+</p>
+
+<p>
+im the better player u js wont accept that
+</p>
+
+<p>
+(this page is so random but i thought itd be cute)
+</p>
+
+</div>
+
+</div>
+
+<div class="leaf" onclick="secretClick()">
+🌿
+</div>
+
+<div class="overlay" id="overlay">
+
+<div class="popup">
+
+<h2>oo yay secret notee</h2>
+
+<p>btw.</p>
+
+<p>
+im so happy we back again
+</p>
+
+<p>
+and if i had to do the whole falling in love thing w you again, i fs would
+</p>
+
+<p>
+I love you the most.
+</p>
+
+<button class="closeBtn"
+onclick="closePopup()">
+
+close
+
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+function secretClick(){
+
+document
+.getElementById("overlay")
+.classList.add("show");
+
+}
+
+function closePopup(){
+
+document
+.getElementById("overlay")
+.classList.remove("show");
+
+}
+
+</script>
+
+</body>
+</html>

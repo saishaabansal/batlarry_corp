@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>terms & conditions of loving u</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Inter:wght@300;400;500&family=Caveat:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#F7F4EE;
+font-family:'Inter',sans-serif;
+color:#596056;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+min-height:100vh;
+overflow:hidden;
+
+opacity:0;
+transform:translateY(12px);
+filter:blur(6px);
+
+animation:pageIn .9s ease forwards;
+
+transition:
+opacity .45s ease,
+transform .45s ease,
+filter .45s ease;
+}
+
+body.fadeOut{
+opacity:0 !important;
+transform:translateY(-10px) !important;
+filter:blur(10px) !important;
+}
+
+@keyframes pageIn{
+
+from{
+opacity:0;
+transform:translateY(12px);
+filter:blur(6px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+filter:blur(0);
+}
+
+}
+
+.bg-blur{
+position:absolute;
+width:500px;
+height:500px;
+background:#d9e3cf;
+border-radius:50%;
+filter:blur(120px);
+opacity:.42;
+
+top:-120px;
+right:-100px;
+}
+
+.card{
+
+background:rgba(255,255,255,.72);
+backdrop-filter:blur(14px);
+
+padding:55px;
+width:90%;
+max-width:760px;
+
+border-radius:28px;
+
+box-shadow:0 14px 45px rgba(0,0,0,.07);
+
+position:relative;
+
+border:1px solid rgba(255,255,255,.85);
+}
+
+h1{
+font-family:'Cormorant Garamond',serif;
+font-size:3rem;
+line-height:1;
+margin-bottom:18px;
+color:#4f564c;
+}
+
+.subtitle{
+font-family:'Caveat',cursive;
+font-size:1.55rem;
+margin-bottom:28px;
+color:#77806f;
+}
+
+.checklist{
+display:grid;
+gap:14px;
+margin-bottom:38px;
+}
+
+.item{
+
+background:#fcfaf6;
+padding:15px 18px;
+border-radius:14px;
+
+transition:all .28s ease;
+}
+
+.item:hover{
+
+transform:translateX(8px);
+background:#edf3e7;
+}
+
+.buttons{
+display:flex;
+gap:18px;
+flex-wrap:wrap;
+}
+
+button{
+
+padding:14px 28px;
+border:none;
+border-radius:999px;
+cursor:pointer;
+
+font-size:.95rem;
+font-family:'Inter',sans-serif;
+
+transition:all .3s ease;
+}
+
+.accept{
+background:#cfdcc4;
+color:#4b5247;
+}
+
+.accept:hover{
+
+transform:translateY(-3px);
+box-shadow:0 8px 22px rgba(0,0,0,.08);
+}
+
+.fineprint{
+
+background:transparent;
+border:1px solid #c8d3bf;
+color:#6c7367;
+}
+
+.fineprint:hover{
+
+background:#edf2e8;
+transform:translateY(-3px);
+}
+
+.corner-note{
+
+position:absolute;
+bottom:18px;
+right:24px;
+
+font-family:'Caveat',cursive;
+font-size:1.3rem;
+opacity:.75;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="bg-blur"></div>
+
+<div class="card">
+
+<h1>
+terms & conditions<br>
+of loving us™
+</h1>
+
+<div class="subtitle">
+effective date: still going, and gon last forever and ever.
+</div>
+
+<div class="checklist">
+
+<div class="item">☑ attachment.</div>
+
+<div class="item">☑ me being dramatic and you being calm</div>
+
+<div class="item">☑ stupid amounts of affection</div>
+
+<div class="item">☑ recurring thoughts of “i need to tell YOU this”</div>
+
+<div class="item">☑ no personal space whatsoever</div>
+
+<div class="item">☑ fighting over flippin XO (ur always cheating while playing btw)</div>
+
+</div>
+
+<div class="buttons">
+
+<button class="accept" onclick="goNext()">
+accept terms
+</button>
+
+<button class="fineprint" onclick="showFinePrint()">
+read fine print
+</button>
+
+</div>
+
+<div class="corner-note">
+made with love(look for a leaf on the next page)
+</div>
+
+</div>
+
+<script>
+
+function goNext(){
+
+document.body.classList.add("fadeOut");
+
+setTimeout(()=>{
+window.location.href="page2.html";
+},430);
+
+}
+
+function showFinePrint(){
+
+alert(
+"fine print: by continuing, you agree to a lot of chaos, emotional attachment, insane amounts of affection, and hearing me yap ab random bs pura din."
+);
+
+}
+
+</script>
+
+</body>
+</html>
